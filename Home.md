@@ -22,7 +22,8 @@
  - 뱀의 머리가 상대편의 몸에 닿으면 죽게 설정하였습니다.
 
 ## 3. 참조 URL
-### - https://github.com/AgarwalGeeks/SnakeGame
+### 
+- https://github.com/AgarwalGeeks/SnakeGame
  - https://github.com/xtur/SnakesAllAround
 
 
