@@ -21,7 +21,12 @@
  - 배경음악을 한국 노래로 바꿨습니다.
  - 뱀의 머리가 상대편의 몸에 닿으면 죽게 설정하였습니다.
 
-## 3.Licence
+## 3. 참조 URL
+### - https://github.com/AgarwalGeeks/SnakeGame
+ - https://github.com/xtur/SnakesAllAround
+
+
+## 4.Licence
 ### Copyright 2017-2019 Grant Jenks
 
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use
